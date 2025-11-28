@@ -1,0 +1,27 @@
+{
+  "name": "zekar-crm-backend",
+  "version": "1.0.0",
+  "description": "CRM Backend API with Node.js + Express + SQLite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "knex migrate:latest --knexfile src/database/knexfile.js",
+    "seed": "knex seed:run --knexfile src/database/knexfile.js",
+    "setup": "npm run migrate && npm run seed"
+  },
+  "keywords": ["crm", "api", "express", "sqlite"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "knex": "^3.1.0",
+    "sqlite3": "^5.1.7",
+    "dotenv": "^16.4.5",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

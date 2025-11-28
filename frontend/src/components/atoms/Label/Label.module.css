@@ -1,0 +1,22 @@
+.label {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-1);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.label:hover {
+  color: var(--color-text-primary);
+}
+
+.label.error {
+  color: var(--color-error);
+}
+
+.required {
+  color: var(--color-error);
+  margin-left: var(--space-1);
+}

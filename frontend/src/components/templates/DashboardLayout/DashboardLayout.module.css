@@ -1,0 +1,32 @@
+.layout {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.main {
+  margin-left: 280px;
+  margin-top: 70px;
+  min-height: calc(100vh - 70px);
+  transition: margin-left var(--transition-base);
+}
+
+.content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-6);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+/* ------ MOBILE ------ */
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+
+  .content {
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+}
